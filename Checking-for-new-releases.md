@@ -12,3 +12,4 @@
 1. Changelog
 
 1. Makefile release BRANCH=vX.X TAG=vX.X.X
+1. Name of merge: Release 'vX.X.X'
